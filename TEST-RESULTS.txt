@@ -1,0 +1,17 @@
+test_action_limit (test_guard.GuardTests.test_action_limit) ... ok
+test_approval_and_replay (test_guard.GuardTests.test_approval_and_replay) ... ok
+test_audit (test_guard.GuardTests.test_audit) ... ok
+test_budget (test_guard.GuardTests.test_budget) ... ok
+test_concurrent_replay (test_guard.GuardTests.test_concurrent_replay) ... ok
+test_default_deny (test_guard.GuardTests.test_default_deny) ... ok
+test_expiry (test_guard.GuardTests.test_expiry) ... ok
+test_failure_charged (test_guard.GuardTests.test_failure_charged) ... ok
+test_invalid_cost (test_guard.GuardTests.test_invalid_cost) ... ok
+test_reject (test_guard.GuardTests.test_reject) ... ok
+test_snapshot (test_guard.GuardTests.test_snapshot) ... ok
+test_stop (test_guard.GuardTests.test_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.006s
+
+OK
